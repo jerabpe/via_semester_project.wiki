@@ -4,10 +4,10 @@ This page is used to report development progress
   App registered, wiki created APIs functionality tested.
 
 ### 18.10.2022
-  Testing PythonFlask and stardet creating API using Swagger
+  Testing PythonFlask and started creating API using Swagger
 
 ### 25.10.2022
-   Working on API
+   Created base for backend using Spring and Java, with generated code from Swagger API.
 
 ### 1.11.2022
    TBA
