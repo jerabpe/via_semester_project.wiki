@@ -7,7 +7,7 @@ This page is used to report development progress
   Testing PythonFlask and started creating API using Swagger
 
 ### 25.10.2022
-   Created base for backend using Spring and Java, with generated code from Swagger API.
+   Created base for backend using Spring and Java, with generated code from Swagger API. 
 
 ### 1.11.2022
    TBA
