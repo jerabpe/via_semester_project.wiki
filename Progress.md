@@ -19,7 +19,7 @@ This page is used to report development progress
    Communication with movieDB API.
 
 ### 22.11.2022
-   TBA
+   YT API.
 
 ### 29.11.2022
    TBA
