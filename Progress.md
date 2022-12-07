@@ -10,10 +10,10 @@ This page is used to report development progress
    Created base for backend using Spring and Java, with generated code from Swagger API. 
 
 ### 1.11.2022
-   TBA
+   Work on backend.
 
 ### 8.11.2022
-   TBA
+   Security and login added.
 
 ### 15.11.2022
    TBA
