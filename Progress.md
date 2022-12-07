@@ -10,13 +10,13 @@ This page is used to report development progress
    Created base for backend using Spring and Java, with generated code from Swagger API. 
 
 ### 1.11.2022
-   Work on backend.
+   Work on backend base.
 
 ### 8.11.2022
    Security and login added.
 
 ### 15.11.2022
-   TBA
+   Communication with movieDB API.
 
 ### 22.11.2022
    TBA
