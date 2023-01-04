@@ -25,7 +25,7 @@ This page is used to report development progress
    WatchList REST controller.
 
 ### 6.12.2022
-   TBA
+   Admin auth on user delete and get endpoints.
 
 ### 13.12.2022
    TBA
