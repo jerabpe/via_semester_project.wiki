@@ -22,7 +22,7 @@ This page is used to report development progress
    YT API.
 
 ### 29.11.2022
-   TBA
+   WatchList REST controller.
 
 ### 6.12.2022
    TBA
