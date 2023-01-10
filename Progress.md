@@ -28,10 +28,10 @@ This page is used to report development progress
    Admin auth on user delete and get endpoints.
 
 ### 13.12.2022
-   TBA
+   Front-end work
 
 ### 3.1.2023
-   TBA
+   Front-end work
 
 ### 10.1.2023
    TBA
