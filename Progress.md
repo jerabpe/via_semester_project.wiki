@@ -34,5 +34,5 @@ This page is used to report development progress
    Front-end work
 
 ### 10.1.2023
-   TBA
+   Finalizing front end, dockerization
 
