@@ -21,3 +21,4 @@ This app cannot compete with big sites like IMDB, but because of its simplicity 
 
 Links:
 [API](https://github.com/jerabpe/via_semester_project/blob/main/server/src/main/resources/openapi.yaml)
+[Docker HUB](https://hub.docker.com/r/jerabpe/via-w2w)
