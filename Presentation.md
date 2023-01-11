@@ -4,8 +4,8 @@ This is a web app showing the best coming out movies and their trailers using [T
 The idea was to create very simple app that shows just small number of recent movies, so the user don't have to go through too many. And it always shows the most recent, so everytime you come, you might get some new suggestions of what to watch.
 
 ## Technologies used
-Server - Spring Boot, H2 database
-Client - HTML, JS, Bootstrap
+* Server - Spring Boot, H2 database
+* Client - HTML, JS, Bootstrap
 
 ## Develompent steps
 * Find and test the public APIs and create API keys
