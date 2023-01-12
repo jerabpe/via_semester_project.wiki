@@ -32,8 +32,6 @@ But unless it is restarted many times it should not matter because all the trail
 ### Deployment:
 Deployed on DigitalOcean using docker image from Docker HUB.
 
-Unfortunatelly the communication did not work :( so it is not currently running.
-
 [API](https://whale-app-pbk6b.ondigitalocean.app/swagger-ui/index.html?url=../openapi.json)
 
 [APP](https://whale-app-pbk6b.ondigitalocean.app/app)
