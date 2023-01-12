@@ -22,3 +22,8 @@ This app cannot compete with big sites like IMDB, but because of its simplicity 
 Links:
 [API](https://github.com/jerabpe/via_semester_project/blob/main/server/src/main/resources/openapi.yaml)
 [Docker HUB](https://hub.docker.com/r/jerabpe/via-w2w)
+
+Deployment:
+Deployed on DigitalOcean using docker image from Docker HUB.
+[API](https://octopus-app-4tjze.ondigitalocean.app/swagger-ui/index.html?url=../openapi.json)
+[APP](https://octopus-app-4tjze.ondigitalocean.app/app)
