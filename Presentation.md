@@ -26,7 +26,9 @@ This app cannot compete with big sites like IMDB, but because of its simplicity 
 
 ### Deployment:
 Deployed on DigitalOcean using docker image from Docker HUB.
-Unfortunatelly the communication did not work :(
+
+Unfortunatelly the communication did not work :( so it is not currently running.
+
 [API](https://octopus-app-4tjze.ondigitalocean.app/swagger-ui/index.html?url=../openapi.json)
 
 [APP](https://octopus-app-4tjze.ondigitalocean.app/app)
