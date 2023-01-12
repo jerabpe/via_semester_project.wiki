@@ -19,6 +19,11 @@ The application can interest anyone, who likes watching movies and needs new tip
 ## Competitors
 This app cannot compete with big sites like IMDB, but because of its simplicity it might attract users, who do not want to be overwhelmed with all the content of big sites.
 
+## Limitations
+There is a limitiation because of YT API daily quotas, if they are exceeded the app cannot load trailers and won't work properly.
+
+But unless it is restarted many times it should not matter because all the trailers are stored in DB so the YT API does not have to be called every time.
+
 ### Links:
 [API](https://github.com/jerabpe/via_semester_project/blob/main/server/src/main/resources/openapi.yaml)
 
