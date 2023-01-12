@@ -34,6 +34,6 @@ Deployed on DigitalOcean using docker image from Docker HUB.
 
 Unfortunatelly the communication did not work :( so it is not currently running.
 
-[API](https://octopus-app-4tjze.ondigitalocean.app/swagger-ui/index.html?url=../openapi.json)
+[API](https://whale-app-pbk6b.ondigitalocean.app/swagger-ui/index.html?url=../openapi.json)
 
-[APP](https://octopus-app-4tjze.ondigitalocean.app/app)
+[APP](https://whale-app-pbk6b.ondigitalocean.app/app)
