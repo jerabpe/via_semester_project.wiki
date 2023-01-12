@@ -37,3 +37,7 @@ Unfortunatelly the communication did not work :( so it is not currently running.
 [API](https://whale-app-pbk6b.ondigitalocean.app/swagger-ui/index.html?url=../openapi.json)
 
 [APP](https://whale-app-pbk6b.ondigitalocean.app/app)
+
+to run locally
+
+docker run jerabpe/via-w2w
